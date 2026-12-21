@@ -177,3 +177,7 @@ BASE_URL=http://127.0.0.1:4173 node scripts/acceptance.mjs
 - 人类新玩家试玩（乐趣、理解度、可读性）仍是最缺的一环，自动化测试替代不了。
 - 桌面键鼠优先；触屏有竖屏重排与虚拟按键，但没有真机竖屏报告。
 - Boss 差异主要是七套弹幕，未做多阶段与召唤机制。
+
+## 许可
+
+本仓库自有代码、测试与文档以 MITNC-1.0（MIT + NO CLAUDE License）发布，见 [LICENSE](LICENSE)；第三方依赖与素材遵循 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 中列出的原许可。
